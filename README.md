@@ -10,6 +10,7 @@ Enlace del video
 
 Información
 
-- Estudiante: Kevin Andrés
+- Estudiante: Kevin Andrés Oino Rojas
+- Yojanes Chocue Velasco 
 - Actividad: Entrega de video
 - Plataforma: YouTube
