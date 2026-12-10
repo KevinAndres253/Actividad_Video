@@ -1,6 +1,4 @@
 # Actividad_Video
-Repositorio para la entrega de actividad en video.
-Entrega de actividad - Video
 
 Descripción: Repositorio creado para compartir el video correspondiente a la actividad académica.
 
